@@ -117,8 +117,8 @@ export default function About() {
                 of <a href="https://docs.google.com/document/d/13grRrzK8DPrfnPfY7mBMmfz9bB1dhvzoh288eKef9Ik/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-amber-700 hover:text-amber-800 underline">Sound Infused Åir</a> created the conditions for this unfolding.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
-                The container matters. The quality of the air you breathe, the sounds that surround you, the space that holds
-                you :: all of it shapes what can materialize.
+                The container matters. The quality of the air we breathe, the sounds that surround us, the space that holds
+                us :: all of it shapes what can materialize.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
                 This is not intellectual work. This is <GlossaryTooltip term="Somatic">somatic</GlossaryTooltip> revelation.
@@ -198,8 +198,8 @@ export default function About() {
               <div className="bg-stone-100 p-6 rounded-lg">
                 <h3 className="text-xl font-semibold text-stone-800 mb-4">The Invitation</h3>
                 <p className="text-lg leading-relaxed text-stone-700 mb-4">
-                  Engage with what resonates. Question what doesn't. Test the frameworks in your own life.
-                  Share what you discover. Build what wants to be built. The stones are yours to forge.
+                  Engage with what resonates. Question what doesn't. Test the frameworks in our own lives.
+                  Share what we discover. Build what wants to be built. The stones are ours to forge.
                 </p>
                 <p className="text-lg leading-relaxed text-stone-700 italic">
                   This is the way. Not the only way. A way that works when worked with trust.
@@ -271,19 +271,19 @@ export default function About() {
                 It is not a product to be purchased. It is a practice to be embodied.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
-                You are invited to explore the archetypes, practice the micro-practices, and participate in conscious value
-                exchange. You are invited to recognize yourself in these patterns :: not because they are new, but because
+                We are invited to explore the archetypes, practice the micro-practices, and participate in conscious value
+                exchange. We are invited to recognize ourselves in these patterns :: not because they are new, but because
                 they are ancient.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
-                Not because you are learning, but because you are remembering.
+                Not because we are learning, but because we are remembering.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
-                This work exists because people like you see it, value it, and choose to support its continued existence.
-                You are not a customer.
+                This work exists because people like us see it, value it, and choose to support its continued existence.
+                We are not customers.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
-                You are a co-creator in the Field.
+                We are co-creators in the Field.
               </p>
             </div>
           </section>
@@ -309,7 +309,7 @@ export default function About() {
                 to experiential gatherings, workshops, and connective experiences.
               </p>
               <p className="text-lg leading-relaxed text-stone-700">
-                May you forge your path with trust, place your stones with intention, and walk forward knowing the Field
+                May we forge our path with trust, place our stones with intention, and walk forward knowing the Field
                 supports each step.
               </p>
             </div>
