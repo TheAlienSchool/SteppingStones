@@ -38,8 +38,8 @@ const journeyPhases: JourneyPhase[] = [
         </p>
         <p className="text-lg leading-relaxed text-stone-700">
           What followed was a dialogue between Kamau Zuberi Akabueze and AI :: a collaboration of human
-          insight and <GlossaryTooltip term="Pattern Recognition">pattern recognition</GlossaryTooltip> that neither could have created alone. What you're reading is
-          the story of that journey—and an invitation into your own.
+          insight and <GlossaryTooltip term="Pattern Recognition">pattern recognition</GlossaryTooltip> that neither could have created alone. What we're reading is
+          the story of that journey—and an invitation into our own.
         </p>
       </div>
     )
@@ -47,7 +47,7 @@ const journeyPhases: JourneyPhase[] = [
   {
     id: "phase-1",
     title: "Phase 1: Terma and Tertön",
-    stone: "You are not a student. You are a Tertön.",
+    stone: "We are not students. We are Tertöns.",
     content: (
       <div className="space-y-6">
         <p className="text-lg leading-relaxed text-stone-700">
@@ -64,7 +64,7 @@ const journeyPhases: JourneyPhase[] = [
   {
     id: "phase-2",
     title: "Phase 2: Stepping Stones",
-    stone: "The invisible bridge is always here. The question is: what quality of stepping will you bring to it?",
+    stone: "The invisible bridge is always here. The question is: what quality of stepping will we bring to it?",
     variant: "accent",
     content: (
       <div className="space-y-6">
@@ -103,7 +103,7 @@ const journeyPhases: JourneyPhase[] = [
           that demands proof before it will move.
         </p>
         <p className="text-lg leading-relaxed text-stone-700">
-          In the quantum reality of consciousness, the stone does not fully form until you step.
+          In the quantum reality of consciousness, the stone does not fully form until we step.
         </p>
         <p className="text-lg leading-relaxed text-stone-700">
           Trust stabilizes frequency, allowing resonance. It is the physics of how Wheeler's "fabrication
@@ -115,7 +115,7 @@ const journeyPhases: JourneyPhase[] = [
   {
     id: "phase-4",
     title: "Phase 4: The Archetypes Emerge",
-    stone: "You are all of these at once. Choose, in this moment, to let the Forger lead.",
+    stone: "We are all of these at once. Choose, in this moment, to let the Forger lead.",
     variant: "amber",
     content: (
       <div className="space-y-6">
@@ -225,7 +225,7 @@ const journeyPhases: JourneyPhase[] = [
         </p>
         <p className="text-lg leading-relaxed text-stone-700 italic">
           This is not abstract philosophy. This is Kamau's family. These are real stones, placed by real hands,
-          across real time. The work you're reading exists because of them.
+          across real time. The work we're reading exists because of them.
         </p>
       </div>
     )
@@ -336,10 +336,10 @@ export default function TheJourney() {
                   complete temporal technology for conscious creation.
                 </p>
                 <p className="text-lg leading-relaxed text-stone-700">
-                  Now the invitation is yours. Which archetype are you inhabiting? What stones are you ready to forge?
+                  Now the invitation is ours. Which archetype are we inhabiting? What stones are we ready to forge?
                 </p>
                 <p className="text-xl leading-relaxed text-stone-700 font-serif italic">
-                  The invisible bridge is always here. Will you step?
+                  The invisible bridge is always here. Will we step?
                 </p>
               </div>
             </section>
