@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const SITE_URL = process.env.SITE_URL || 'https://wayof.vercel.app';
+const SITE_URL = process.env.SITE_URL || 'https://wayof.thealienschool.com';
 const DIST_PATH = path.resolve(__dirname, '../dist');
 const INDEX_HTML_PATH = path.join(DIST_PATH, 'index.html');
 const PAGES_DIR = path.resolve(__dirname, '../client/src/pages');
